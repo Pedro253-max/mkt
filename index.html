@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de Vendas</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      color: #fff;
+    }
+
+    /* Hero */
+    header {
+      position: relative;
+      height: 70vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    header img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.55;
+      top: 0;
+      left: 0;
+    }
+
+    header .content {
+      position: relative;
+      z-index: 1;
+      padding: 0 15px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      color: #FFD700;
+      margin-bottom: 15px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #f1f1f1;
+      text-shadow: 1px 1px 6px rgba(0,0,0,0.8);
+    }
+
+    /* Produtos */
+    .produtos {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .produtos {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .card {
+      background: #111;
+      border: 2px solid #FFD700;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card .info {
+      padding: 20px;
+    }
+
+    .card h2 {
+      color: #FFD700;
+      margin: 0 0 10px;
+    }
+
+    .card p {
+      color: #ccc;
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    .card a {
+      display: block;
+      width: 100%;
+      margin-top: 15px;
+      padding: 12px;
+      background: #FFD700;
+      text-align: center;
+      text-decoration: none;
+      color: #000;
+      font-weight: bold;
+      font-size: 1rem;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    .card a:hover {
+      background: #e6c200;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #222;
+      color: #777;
+      background: #000;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header>
+    <!-- Lifestyle de luxo (carros de luxo + mansão) -->
+    <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a" alt="Lifestyle de Luxo">
+    <div class="content">
+      <h1>O segredo que transforma ideias em lucro</h1>
+      <p>Descubra o caminho que poucos conhecem e começe a ganhar de verdade hoje mesmo</p>
+    </div>
+  </header>
+
+  <!-- Produtos -->
+  <section class="produtos">
+    <!-- Card Investimentos -->
+    <div class="card">
+      <img src="invt imagem.jpeg" alt="Investimentos">
+      <div class="info">
+        <h2>Patrimônio Oculto</h2>
+        <p>Investir não precisa ser arriscado ou confuso. Existe um caminho seguro para multiplicar seu dinheiro e conquistar liberdade financeira sem cair em promessas milagrosas. Este guia revela os princípios que grandes investidores usam para proteger, crescer e blindar seu patrimônio — de forma acessível, clara e aplicável. Descubra como fazer o seu dinheiro trabalhar por você e alcance a tranquilidade que sempre sonhou.</p>
+        <a href="https://pay.kiwify.com.br/uGFN625" target="_blank">Quero multiplicar meu dinheiro com segurança</a>
+      </div>
+    </div>
+
+    <!-- Card Marketing Digital -->
+    <div class="card">
+      <img src="mkt.jpeg" alt="Marketing Digital">
+      <div class="info">
+        <h2>O Jogo do Lucro</h2>
+        <p>O mercado digital não é sorte — é estratégia. Enquanto a maioria entra sem direção, poucos conhecem as verdadeiras regras do jogo. Neste guia prático, você vai aprender a transformar ideias simples em vendas reais, usando táticas que realmente funcionam. Chega de tentar no escuro: domine o jogo, maximize seus resultados e construa uma base sólida de lucros online.</p>
+        <a href="https://pay.kiwify.com.br/jQnRgyh" target="_blank">Quero minha primeira venda</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p></p>
+  </footer>
+
+</body>
+</html>
